@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Página não encontrada</title>
+<meta name="robots" content="noindex">
+<script>
+  // Caminhos profundos dos painéis migrados (ex.: /vbp-parana/qualquer/coisa).
+  (function () {
+    var panels = ['vbp-parana', 'precos-diarios', 'precos-florestais', 'precos-de-terras', 'comexstat-parana', 'emprego-agro-parana', 'censo-parana', 'credito-rural-parana', 'saude-parana', 'seguranca-parana'];
+    var parts = location.pathname.split('/');
+    if (panels.indexOf(parts[1]) !== -1) {
+      location.replace("https://datageoparana.github.io" + location.pathname + location.search + location.hash);
+    }
+  })();
+</script>
+</head>
+<body>
+<p>Página não encontrada. Os painéis do Datageo Paraná estão em <a href="https://datageoparana.github.io/">https://datageoparana.github.io</a>.</p>
+</body>
+</html>
